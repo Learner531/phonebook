@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <h1>Welcome to Phonebook</h1>
+
+    <div class="actions">
+        <button id="addContactBtn">➕ Add New Contact</button>
+        <button id="viewContactsBtn">📒 View All Contacts</button>
+        <button id="updateContactBtn">✏️ Update Contact</button>
+        <button id="deleteContactBtn">🗑️ Delete Contact</button>
+        <button id="searchContactBtn">🔍 Search Contact</button>
+    </div>
+    
+    <div class="search-container" style="display: none;">
+        <input type="text" id="searchInput" placeholder="Enter name or phone number to search...">
+        <button id="performSearchBtn">Search</button>
+        <button id="clearSearchBtn">Clear</button>
+    </div>
+    
+    <div class="add-container" style="display: none;">
+        <h3>Add New Contact</h3>
+        <input type="text" id="addNameInput" placeholder="Enter name...">
+        <input type="text" id="addPhoneInput" placeholder="Enter phone number...">
+        <button id="performAddBtn">Add Contact</button>
+        <button id="cancelAddBtn">Cancel</button>
+    </div>
+    
+    <div class="update-container" style="display: none;">
+        <h3>Update Contact</h3>
+        <input type="number" id="updateIdInput" placeholder="Enter contact ID to update...">
+        <input type="text" id="updateNameInput" placeholder="Enter new name...">
+        <input type="text" id="updatePhoneInput" placeholder="Enter new phone number...">
+        <button id="performUpdateBtn">Update Contact</button>
+        <button id="cancelUpdateBtn">Cancel</button>
+    </div>
+    
+    <div class="delete-container" style="display: none;">
+        <h3>Delete Contact</h3>
+        <input type="number" id="deleteIdInput" placeholder="Enter contact ID to delete...">
+        <button id="performDeleteBtn">Delete Contact</button>
+        <button id="cancelDeleteBtn">Cancel</button>
+    </div>
+    
+    <script src="../js/script.js"></script>
+</body>
+</html>
